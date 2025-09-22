@@ -372,21 +372,21 @@ def generate_launch_description():
                 'enable_gnss',
                 default_value='false',
                 description='Enable GNSS fusion to fix positional tracking pose with GNSS data from messages of type `sensor_msgs::msg::NavSatFix`. The fix topic can be customized in `common_stereo.yaml`.',
-                choices=['true', 'false']),
+                choices=['true', 'false', 'True', 'False']),
             DeclareLaunchArgument(
                 'gnss_antenna_offset',
                 default_value='[]',
                 description='Position of the GNSS antenna with respect to the mounting point of the ZED camera. Format: [x,y,z]'),
             DeclareLaunchArgument(
                 'use_sim_time',
-                default_value='false',
+                default_value='False',
                 description='If set to `true` the node will wait for messages on the `/clock` topic to start and will use this information as the timestamp reference',
-                choices=['true', 'false']),
+                choices=['True', 'False']),
             DeclareLaunchArgument(
                 'sim_mode',
-                default_value='false',
+                default_value='False',
                 description='Enable simulation mode. Set `sim_address` and `sim_port` to configure the simulator input.',
-                choices=['true', 'false']),
+                choices=['True', 'False']),
             DeclareLaunchArgument(
                 'sim_address',
                 default_value='127.0.0.1',
